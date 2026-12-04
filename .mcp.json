@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "sap": {
+      "type": "http",
+      "url": "https://mcp.sap.oobeprotocol.ai/mcp"
+    },
+    "multihopper": {
+      "type": "http",
+      "url": "https://multihopper.com/api/mcp",
+      "headers": {
+        "x-api-key": "${MULTIHOPPER_API_KEY}"
+      }
+    },
+    "multihopper-docs": {
+      "type": "http",
+      "url": "https://dev-docs.multihopper.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "steve-capital-agent",
+  "version": "0.1.0",
+  "description": "Autonomous, fail-closed Solana Capital & Treasury Routing Agent integrating OOBE/Steve Capital SAP MCP and MultiHopper programmable transfers.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "start:once": "tsx src/cli.ts run",
+    "check:mcp": "tsx src/cli.ts check-mcp",
+    "export:submission": "tsx src/cli.ts export-submission"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
